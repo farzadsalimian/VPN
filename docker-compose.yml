@@ -1,0 +1,6 @@
+    version: '3.8'
+    services:
+      argosbx:
+        image: ygkkk/argosbx
+        container_name: argosbx_container
+        restart: always
